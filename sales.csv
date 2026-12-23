@@ -1,0 +1,301 @@
+sale_id,sale_date,dealer_city,model,customer_age,payment_method,price_usd
+5001,2025-01-01,Nukus,Cobalt,30,Bank Loan,12771.16
+5002,2025-01-02,Bukhara,Onix,31,Bank Loan,17034.77
+5003,2025-01-02,Nukus,Damas,60,Bank Loan,8575.19
+5004,2025-01-08,Bukhara,Lacetti,35,Leasing,16422.2
+5005,2025-01-08,Namangan,Tracker,63,Cash,20015.91
+5006,2025-01-11,Bukhara,Lacetti,25,Leasing,16388.51
+5007,2025-01-14,Namangan,Cobalt,61,Leasing,14344.13
+5008,2025-01-15,Namangan,Tracker,33,Leasing,20000.39
+5009,2025-01-15,Nukus,Lacetti,57,Installment,14084.29
+5010,2025-01-17,Namangan,Onix,22,Leasing,16651.38
+5011,2025-01-19,Tashkent,Cobalt,59,Leasing,11895.24
+5012,2025-01-19,Andijan,Cobalt,59,Installment,13814.35
+5013,2025-01-19,Namangan,Labo,64,Bank Loan,9157.25
+5014,2025-01-21,Tashkent,Tracker,40,Leasing,19388.66
+5015,2025-01-21,Bukhara,Damas,26,Installment,8527.32
+5016,2025-01-23,Bukhara,Cobalt,33,Bank Loan,13743.7
+5017,2025-01-24,Fergana,Onix,54,Installment,18567.32
+5018,2025-01-27,Karshi,Labo,39,Installment,8511.85
+5019,2025-01-28,Samarkand,Damas,30,Bank Loan,8349.33
+5020,2025-01-28,Nukus,Tracker,56,Installment,21896.87
+5021,2025-01-29,Tashkent,Damas,37,Cash,8865.09
+5022,2025-01-31,Namangan,Lacetti,58,Leasing,14843.9
+5023,2025-01-31,Samarkand,Tracker,64,Bank Loan,22761.17
+5024,2025-02-05,Fergana,Lacetti,60,Bank Loan,13847.57
+5025,2025-02-05,Karshi,Tracker,65,Installment,19252.87
+5026,2025-02-06,Bukhara,Tracker,23,Cash,20633.18
+5027,2025-02-06,Samarkand,Cobalt,27,Bank Loan,14364.82
+5028,2025-02-07,Karshi,Onix,44,Leasing,16122.69
+5029,2025-02-08,Bukhara,Onix,47,Cash,18124.49
+5030,2025-02-08,Namangan,Lacetti,23,Installment,15560.39
+5031,2025-02-11,Andijan,Labo,44,Cash,8828.75
+5032,2025-02-11,Fergana,Tracker,24,Leasing,20469.34
+5033,2025-02-11,Samarkand,Cobalt,50,Cash,12349.52
+5034,2025-02-13,Tashkent,Tracker,24,Installment,19848.42
+5035,2025-02-15,Andijan,Labo,25,Bank Loan,9756.0
+5036,2025-02-16,Andijan,Onix,42,Bank Loan,16387.64
+5037,2025-02-16,Bukhara,Onix,29,Installment,15684.36
+5038,2025-02-16,Tashkent,Labo,29,Cash,8261.87
+5039,2025-02-17,Andijan,Cobalt,58,Installment,13849.96
+5040,2025-02-20,Tashkent,Damas,29,Leasing,7878.79
+5041,2025-02-20,Samarkand,Onix,51,Leasing,16050.04
+5042,2025-02-21,Samarkand,Cobalt,49,Bank Loan,13158.09
+5043,2025-02-21,Namangan,Onix,50,Cash,15818.1
+5044,2025-02-21,Nukus,Damas,48,Cash,9197.74
+5045,2025-02-23,Karshi,Lacetti,25,Cash,15840.96
+5046,2025-02-28,Samarkand,Cobalt,29,Installment,13395.74
+5047,2025-02-28,Fergana,Onix,45,Installment,17764.15
+5048,2025-03-01,Nukus,Lacetti,27,Cash,15241.1
+5049,2025-03-02,Andijan,Tracker,48,Leasing,21603.67
+5050,2025-03-02,Karshi,Labo,46,Leasing,8778.48
+5051,2025-03-04,Nukus,Tracker,41,Installment,19380.34
+5052,2025-03-05,Karshi,Cobalt,25,Cash,14258.98
+5053,2025-03-06,Samarkand,Damas,68,Installment,7749.17
+5054,2025-03-09,Fergana,Labo,63,Cash,9020.83
+5055,2025-03-11,Nukus,Lacetti,67,Cash,14800.43
+5056,2025-03-14,Fergana,Cobalt,27,Bank Loan,13376.03
+5057,2025-03-15,Andijan,Labo,27,Installment,9191.45
+5058,2025-03-16,Namangan,Onix,57,Bank Loan,16887.95
+5059,2025-03-18,Tashkent,Lacetti,59,Installment,16225.95
+5060,2025-03-18,Namangan,Damas,42,Installment,7888.67
+5061,2025-03-18,Bukhara,Damas,57,Leasing,7890.25
+5062,2025-03-19,Tashkent,Damas,26,Bank Loan,7827.0
+5063,2025-03-19,Fergana,Lacetti,31,Installment,14992.51
+5064,2025-03-20,Samarkand,Cobalt,24,Bank Loan,13678.99
+5065,2025-03-21,Tashkent,Labo,64,Cash,9357.54
+5066,2025-03-22,Nukus,Cobalt,52,Leasing,12982.78
+5067,2025-03-22,Samarkand,Lacetti,43,Leasing,14567.18
+5068,2025-03-23,Karshi,Damas,54,Installment,8053.19
+5069,2025-03-24,Tashkent,Damas,21,Bank Loan,7952.83
+5070,2025-03-26,Bukhara,Cobalt,37,Installment,14238.31
+5071,2025-03-27,Karshi,Cobalt,68,Leasing,12174.96
+5072,2025-03-30,Andijan,Labo,53,Installment,8294.62
+5073,2025-03-31,Tashkent,Damas,48,Cash,8235.31
+5074,2025-04-03,Fergana,Lacetti,57,Leasing,16446.37
+5075,2025-04-07,Nukus,Onix,39,Cash,17009.6
+5076,2025-04-07,Fergana,Lacetti,31,Leasing,13835.48
+5077,2025-04-08,Samarkand,Tracker,48,Cash,22679.08
+5078,2025-04-12,Nukus,Labo,54,Cash,8815.65
+5079,2025-04-15,Fergana,Lacetti,35,Installment,16299.52
+5080,2025-04-17,Samarkand,Labo,54,Bank Loan,8204.84
+5081,2025-04-19,Bukhara,Cobalt,36,Cash,12752.75
+5082,2025-04-26,Bukhara,Labo,59,Bank Loan,8510.15
+5083,2025-04-26,Karshi,Tracker,50,Leasing,19301.41
+5084,2025-04-26,Fergana,Tracker,61,Installment,22696.62
+5085,2025-04-27,Karshi,Labo,49,Installment,8822.6
+5086,2025-04-28,Fergana,Cobalt,53,Cash,13353.55
+5087,2025-04-29,Tashkent,Cobalt,24,Installment,13029.36
+5088,2025-04-30,Samarkand,Cobalt,60,Leasing,12066.83
+5089,2025-04-30,Tashkent,Lacetti,49,Bank Loan,15457.96
+5090,2025-05-01,Bukhara,Cobalt,24,Leasing,13387.51
+5091,2025-05-03,Fergana,Damas,66,Cash,8897.55
+5092,2025-05-03,Tashkent,Onix,36,Leasing,17807.22
+5093,2025-05-03,Bukhara,Lacetti,44,Installment,15294.8
+5094,2025-05-05,Fergana,Cobalt,64,Cash,12843.54
+5095,2025-05-08,Samarkand,Tracker,42,Cash,21589.22
+5096,2025-05-09,Namangan,Onix,37,Bank Loan,17913.65
+5097,2025-05-10,Bukhara,Cobalt,43,Installment,12078.75
+5098,2025-05-16,Nukus,Tracker,29,Cash,21793.92
+5099,2025-05-16,Fergana,Cobalt,29,Cash,13272.31
+5100,2025-05-16,Fergana,Tracker,22,Installment,21681.82
+5101,2025-05-17,Andijan,Cobalt,42,Leasing,12325.66
+5102,2025-05-17,Bukhara,Labo,30,Cash,8460.12
+5103,2025-05-17,Samarkand,Cobalt,53,Cash,13986.07
+5104,2025-05-18,Bukhara,Tracker,59,Leasing,20347.06
+5105,2025-05-20,Bukhara,Labo,67,Leasing,8350.82
+5106,2025-05-20,Andijan,Damas,49,Installment,8257.37
+5107,2025-05-22,Andijan,Tracker,55,Bank Loan,22135.2
+5108,2025-05-23,Karshi,Cobalt,33,Installment,14288.99
+5109,2025-05-25,Karshi,Tracker,50,Installment,22788.52
+5110,2025-05-25,Nukus,Lacetti,31,Bank Loan,15233.43
+5111,2025-05-28,Namangan,Onix,24,Leasing,16131.72
+5112,2025-05-28,Samarkand,Cobalt,66,Cash,13261.35
+5113,2025-05-28,Bukhara,Cobalt,38,Leasing,12084.69
+5114,2025-05-28,Nukus,Onix,26,Bank Loan,16161.25
+5115,2025-05-28,Tashkent,Lacetti,47,Cash,16340.43
+5116,2025-05-30,Andijan,Lacetti,45,Cash,15230.82
+5117,2025-05-30,Fergana,Cobalt,27,Installment,12436.35
+5118,2025-06-02,Namangan,Labo,51,Bank Loan,8308.92
+5119,2025-06-02,Tashkent,Tracker,26,Cash,20876.44
+5120,2025-06-03,Bukhara,Cobalt,56,Leasing,12414.14
+5121,2025-06-05,Andijan,Damas,40,Cash,8841.88
+5122,2025-06-05,Karshi,Damas,25,Cash,7981.5
+5123,2025-06-06,Tashkent,Lacetti,61,Bank Loan,15505.54
+5124,2025-06-07,Nukus,Tracker,21,Installment,19574.31
+5125,2025-06-09,Bukhara,Labo,63,Cash,9045.13
+5126,2025-06-11,Samarkand,Onix,54,Cash,18891.36
+5127,2025-06-12,Tashkent,Lacetti,61,Leasing,16307.66
+5128,2025-06-12,Tashkent,Cobalt,43,Cash,12509.13
+5129,2025-06-14,Samarkand,Cobalt,58,Installment,12477.81
+5130,2025-06-14,Fergana,Labo,62,Bank Loan,8150.37
+5131,2025-06-15,Karshi,Tracker,61,Bank Loan,20858.49
+5132,2025-06-15,Karshi,Labo,23,Installment,8182.27
+5133,2025-06-16,Andijan,Labo,23,Installment,8149.47
+5134,2025-06-18,Karshi,Cobalt,37,Cash,13163.46
+5135,2025-06-18,Fergana,Tracker,24,Installment,19764.41
+5136,2025-06-19,Fergana,Cobalt,48,Leasing,12186.19
+5137,2025-06-20,Nukus,Tracker,42,Bank Loan,20758.95
+5138,2025-06-20,Fergana,Lacetti,54,Installment,15782.0
+5139,2025-06-23,Samarkand,Damas,48,Bank Loan,8763.33
+5140,2025-06-24,Samarkand,Onix,26,Installment,16644.43
+5141,2025-06-26,Karshi,Tracker,59,Leasing,20182.56
+5142,2025-06-28,Fergana,Labo,49,Cash,9247.6
+5143,2025-07-05,Fergana,Tracker,60,Leasing,22480.15
+5144,2025-07-13,Tashkent,Cobalt,25,Leasing,13473.67
+5145,2025-07-14,Bukhara,Cobalt,22,Bank Loan,13157.72
+5146,2025-07-14,Karshi,Onix,23,Bank Loan,17912.69
+5147,2025-07-15,Fergana,Damas,44,Leasing,7977.59
+5148,2025-07-16,Bukhara,Onix,64,Leasing,15781.87
+5149,2025-07-16,Samarkand,Cobalt,57,Bank Loan,12805.03
+5150,2025-07-17,Fergana,Onix,62,Installment,16885.93
+5151,2025-07-23,Tashkent,Labo,68,Bank Loan,9707.88
+5152,2025-07-25,Samarkand,Lacetti,37,Installment,15276.46
+5153,2025-07-26,Namangan,Tracker,65,Leasing,20785.09
+5154,2025-07-26,Samarkand,Labo,49,Bank Loan,8283.48
+5155,2025-07-28,Samarkand,Tracker,64,Installment,20780.44
+5156,2025-07-29,Samarkand,Tracker,56,Installment,20389.7
+5157,2025-07-29,Bukhara,Cobalt,44,Bank Loan,14003.41
+5158,2025-07-29,Bukhara,Damas,36,Leasing,9176.21
+5159,2025-07-30,Fergana,Damas,50,Bank Loan,8177.43
+5160,2025-07-30,Samarkand,Onix,40,Leasing,18593.01
+5161,2025-07-31,Nukus,Tracker,47,Cash,21875.48
+5162,2025-08-01,Samarkand,Labo,49,Leasing,9728.05
+5163,2025-08-01,Bukhara,Tracker,56,Bank Loan,21069.44
+5164,2025-08-02,Tashkent,Labo,28,Bank Loan,8810.45
+5165,2025-08-06,Fergana,Cobalt,66,Bank Loan,12286.64
+5166,2025-08-08,Namangan,Cobalt,26,Installment,14243.71
+5167,2025-08-10,Namangan,Labo,29,Installment,9154.6
+5168,2025-08-11,Bukhara,Onix,58,Bank Loan,17435.48
+5169,2025-08-12,Fergana,Labo,57,Cash,9194.85
+5170,2025-08-13,Namangan,Damas,62,Bank Loan,7729.96
+5171,2025-08-13,Tashkent,Onix,52,Installment,17049.74
+5172,2025-08-13,Karshi,Tracker,36,Leasing,22826.6
+5173,2025-08-14,Tashkent,Cobalt,31,Leasing,13008.86
+5174,2025-08-15,Andijan,Lacetti,42,Bank Loan,15179.33
+5175,2025-08-15,Fergana,Cobalt,67,Installment,14028.71
+5176,2025-08-15,Fergana,Lacetti,53,Cash,14154.22
+5177,2025-08-16,Samarkand,Cobalt,38,Leasing,12479.34
+5178,2025-08-17,Tashkent,Labo,39,Leasing,8314.49
+5179,2025-08-19,Bukhara,Onix,41,Installment,17054.84
+5180,2025-08-19,Karshi,Labo,53,Leasing,9372.31
+5181,2025-08-21,Karshi,Lacetti,22,Cash,16324.32
+5182,2025-08-21,Andijan,Lacetti,34,Installment,15240.79
+5183,2025-08-22,Karshi,Damas,59,Leasing,7680.86
+5184,2025-08-22,Samarkand,Cobalt,48,Bank Loan,13216.73
+5185,2025-08-22,Nukus,Cobalt,44,Cash,13693.77
+5186,2025-08-25,Andijan,Lacetti,44,Installment,13923.36
+5187,2025-08-25,Karshi,Damas,56,Installment,8218.16
+5188,2025-08-28,Samarkand,Onix,29,Cash,17920.32
+5189,2025-08-29,Fergana,Lacetti,56,Installment,14857.28
+5190,2025-08-29,Nukus,Labo,53,Cash,8413.4
+5191,2025-08-29,Fergana,Damas,51,Leasing,7662.26
+5192,2025-08-29,Bukhara,Labo,41,Installment,9105.64
+5193,2025-08-30,Namangan,Labo,58,Installment,8743.02
+5194,2025-08-31,Karshi,Onix,66,Installment,18408.35
+5195,2025-09-05,Fergana,Lacetti,42,Cash,16140.67
+5196,2025-09-05,Tashkent,Lacetti,59,Leasing,15467.74
+5197,2025-09-06,Andijan,Cobalt,67,Cash,14292.68
+5198,2025-09-07,Nukus,Onix,30,Bank Loan,17260.48
+5199,2025-09-08,Samarkand,Damas,33,Cash,8516.11
+5200,2025-09-09,Bukhara,Lacetti,47,Bank Loan,14684.71
+5201,2025-09-10,Karshi,Lacetti,68,Cash,15230.28
+5202,2025-09-11,Andijan,Tracker,56,Installment,19552.33
+5203,2025-09-11,Nukus,Tracker,41,Bank Loan,20913.48
+5204,2025-09-13,Fergana,Lacetti,55,Installment,16420.16
+5205,2025-09-13,Namangan,Tracker,60,Leasing,22087.96
+5206,2025-09-14,Namangan,Labo,56,Installment,9702.47
+5207,2025-09-15,Namangan,Labo,39,Bank Loan,9675.53
+5208,2025-09-17,Fergana,Tracker,51,Installment,21819.95
+5209,2025-09-18,Namangan,Onix,39,Cash,18756.21
+5210,2025-09-18,Nukus,Onix,46,Installment,17907.85
+5211,2025-09-21,Namangan,Labo,66,Cash,8568.77
+5212,2025-09-23,Namangan,Cobalt,68,Leasing,14185.02
+5213,2025-09-23,Namangan,Labo,56,Installment,8418.52
+5214,2025-09-25,Andijan,Labo,36,Cash,8260.69
+5215,2025-09-27,Andijan,Tracker,61,Bank Loan,22620.74
+5216,2025-10-01,Fergana,Damas,66,Leasing,7760.32
+5217,2025-10-03,Bukhara,Damas,21,Bank Loan,8689.91
+5218,2025-10-04,Karshi,Lacetti,51,Bank Loan,15668.39
+5219,2025-10-05,Tashkent,Cobalt,26,Bank Loan,12677.92
+5220,2025-10-05,Tashkent,Onix,32,Leasing,18112.67
+5221,2025-10-06,Tashkent,Labo,46,Leasing,9662.67
+5222,2025-10-06,Namangan,Labo,23,Cash,9667.23
+5223,2025-10-09,Samarkand,Cobalt,42,Installment,13294.9
+5224,2025-10-09,Karshi,Lacetti,29,Leasing,16643.39
+5225,2025-10-10,Samarkand,Cobalt,42,Bank Loan,12357.03
+5226,2025-10-10,Namangan,Tracker,66,Bank Loan,20835.66
+5227,2025-10-10,Namangan,Damas,57,Bank Loan,8778.59
+5228,2025-10-10,Nukus,Labo,48,Installment,9113.62
+5229,2025-10-10,Samarkand,Damas,32,Bank Loan,8241.33
+5230,2025-10-13,Andijan,Lacetti,21,Installment,14713.44
+5231,2025-10-16,Namangan,Lacetti,42,Installment,14458.01
+5232,2025-10-19,Tashkent,Onix,37,Installment,18060.51
+5233,2025-10-19,Samarkand,Tracker,50,Installment,19945.21
+5234,2025-10-20,Namangan,Labo,65,Cash,8764.21
+5235,2025-10-22,Namangan,Tracker,44,Bank Loan,22664.52
+5236,2025-10-23,Karshi,Labo,30,Leasing,9702.51
+5237,2025-10-23,Fergana,Tracker,47,Leasing,22955.35
+5238,2025-10-24,Andijan,Onix,36,Cash,18321.58
+5239,2025-10-27,Fergana,Onix,25,Cash,17149.27
+5240,2025-10-28,Andijan,Damas,57,Bank Loan,8926.04
+5241,2025-10-28,Karshi,Labo,28,Bank Loan,8632.8
+5242,2025-10-29,Samarkand,Tracker,53,Leasing,21332.59
+5243,2025-10-29,Nukus,Damas,50,Cash,8325.49
+5244,2025-10-30,Namangan,Onix,67,Cash,17200.85
+5245,2025-11-01,Tashkent,Lacetti,68,Bank Loan,14512.93
+5246,2025-11-01,Nukus,Onix,43,Cash,15916.0
+5247,2025-11-02,Samarkand,Onix,51,Cash,18955.61
+5248,2025-11-03,Bukhara,Cobalt,62,Leasing,12897.17
+5249,2025-11-03,Nukus,Cobalt,49,Leasing,14357.14
+5250,2025-11-06,Bukhara,Lacetti,62,Installment,14007.72
+5251,2025-11-07,Nukus,Damas,54,Bank Loan,7885.56
+5252,2025-11-08,Tashkent,Tracker,22,Installment,22914.9
+5253,2025-11-09,Nukus,Lacetti,55,Leasing,15728.15
+5254,2025-11-13,Fergana,Labo,30,Installment,8495.77
+5255,2025-11-13,Samarkand,Labo,23,Leasing,9668.6
+5256,2025-11-14,Tashkent,Onix,36,Bank Loan,18202.98
+5257,2025-11-15,Tashkent,Damas,49,Cash,7761.43
+5258,2025-11-16,Nukus,Labo,49,Bank Loan,9333.92
+5259,2025-11-17,Tashkent,Onix,29,Installment,16391.99
+5260,2025-11-17,Fergana,Labo,57,Installment,9461.84
+5261,2025-11-17,Bukhara,Labo,63,Bank Loan,8588.0
+5262,2025-11-17,Tashkent,Lacetti,56,Bank Loan,14646.45
+5263,2025-11-19,Karshi,Tracker,24,Installment,21715.0
+5264,2025-11-19,Fergana,Tracker,65,Leasing,21685.37
+5265,2025-11-20,Nukus,Lacetti,32,Leasing,14207.73
+5266,2025-11-21,Namangan,Labo,66,Bank Loan,9518.88
+5267,2025-11-22,Nukus,Lacetti,47,Bank Loan,16427.75
+5268,2025-11-28,Andijan,Lacetti,42,Cash,14479.29
+5269,2025-11-28,Samarkand,Lacetti,55,Bank Loan,16231.69
+5270,2025-11-29,Tashkent,Damas,25,Bank Loan,8029.54
+5271,2025-11-30,Andijan,Onix,51,Bank Loan,18065.21
+5272,2025-11-30,Tashkent,Cobalt,34,Bank Loan,12632.97
+5273,2025-12-02,Karshi,Tracker,36,Bank Loan,19469.26
+5274,2025-12-03,Fergana,Lacetti,39,Leasing,16428.87
+5275,2025-12-04,Fergana,Lacetti,40,Installment,15322.59
+5276,2025-12-05,Karshi,Cobalt,50,Cash,13157.04
+5277,2025-12-05,Fergana,Tracker,34,Installment,20877.96
+5278,2025-12-06,Andijan,Cobalt,68,Bank Loan,12909.83
+5279,2025-12-06,Nukus,Damas,39,Bank Loan,8017.24
+5280,2025-12-10,Nukus,Labo,57,Bank Loan,8635.77
+5281,2025-12-11,Fergana,Lacetti,37,Leasing,15371.86
+5282,2025-12-12,Karshi,Tracker,50,Bank Loan,21566.78
+5283,2025-12-12,Bukhara,Tracker,29,Leasing,22179.9
+5284,2025-12-17,Tashkent,Labo,54,Cash,9633.73
+5285,2025-12-18,Tashkent,Damas,21,Leasing,9112.3
+5286,2025-12-18,Andijan,Labo,25,Bank Loan,9507.33
+5287,2025-12-19,Karshi,Damas,44,Cash,7949.95
+5288,2025-12-19,Karshi,Onix,63,Leasing,17779.5
+5289,2025-12-21,Nukus,Damas,21,Cash,7610.58
+5290,2025-12-22,Namangan,Onix,22,Leasing,18058.24
+5291,2025-12-22,Samarkand,Labo,54,Bank Loan,8256.93
+5292,2025-12-24,Namangan,Labo,43,Installment,8401.28
+5293,2025-12-24,Nukus,Lacetti,50,Bank Loan,14004.16
+5294,2025-12-25,Samarkand,Tracker,62,Cash,19903.43
+5295,2025-12-26,Nukus,Damas,56,Leasing,8248.45
+5296,2025-12-27,Bukhara,Damas,26,Leasing,8618.8
+5297,2025-12-28,Fergana,Lacetti,57,Cash,15645.23
+5298,2025-12-28,Andijan,Onix,34,Leasing,18708.2
+5299,2025-12-28,Samarkand,Cobalt,64,Installment,11991.4
+5300,2025-12-30,Tashkent,Onix,32,Installment,17534.58
